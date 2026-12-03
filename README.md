@@ -16,57 +16,15 @@
 
 ---
 
-## 📅 今日论文 — 2026-12-02　　[→ 查看完整报告](daily/2026-12-02.md)
+## 📅 今日论文 — 2026-12-03
 
-> 共筛选出 **2** 篇论文 | 更新于 2026-12-02 17:15 UTC
-
-### 论文目录与概要
-
-| # | 论文标题 | 核心概要 | 来源机构 | 第一作者 |
-|---|---------|---------|---------|--------|
-| 1 | [Bayesian Graphical Memory for Active Evidence Retrieval in L…](http://arxiv.org/abs/2612.01614v1) | 通过检索增强生成（RAG）为大型语言模型（LLM）赋予外部知识，已成为知识密集型推理的标准做法。然而，当前主流的基于向量和图的检索管道通过语义相似性或确定的实体关系链接来组织外部语料库。由于缺乏任务变… | — | Haowen Wan |
-| 2 | [Mitigating Knowledge Conflicts in Retrieval-Augmented Genera…](http://arxiv.org/abs/2612.01132v1) | 检索增强生成（RAG）已被广泛采用，使大语言模型（LLM）能够将外部知识源作为其回复的依据。然而，最近的研究表明，检索到的外部知识与模型的参数化知识之间存在冲突，可能导致幻觉输出，而当检索到的文档包含… | — | Dahyun Jung |
-
-### 论文详情
-
-<details>
-<summary><b>1. Bayesian Graphical Memory for Active Evidence Retrieval in Large Language Models</b></summary>
-
-| 字段 | 内容 |
-|------|------|
-| **作者** | Haowen Wan、Wenqing Zhou、Zhaoyang Li、Qianqian Yang |
-| **所属机构** | （详见原文） |
-| **发布时间** | 2026-12-01T11:50:48Z |
-| **关键词** | `RAG` |
-| **原文链接** | [http://arxiv.org/abs/2612.01614v1](http://arxiv.org/abs/2612.01614v1) |
-
-**📝 摘要概括：**
-
-> 通过检索增强生成（RAG）为大型语言模型（LLM）赋予外部知识，已成为知识密集型推理的标准做法。然而，当前主流的基于向量和图的检索管道通过语义相似性或确定的实体关系链接来组织外部语料库。由于缺乏任务变量的显式联合概率分布，此类系统难以利用……之间的统计依赖性。
-
-</details>
-
-<details>
-<summary><b>2. Mitigating Knowledge Conflicts in Retrieval-Augmented Generation via Inference-Time Representation Editing</b></summary>
-
-| 字段 | 内容 |
-|------|------|
-| **作者** | Dahyun Jung、Jaehyung Seo、Heuiseok Lim |
-| **所属机构** | （详见原文） |
-| **发布时间** | 2026-12-01T06:58:53Z |
-| **关键词** | `RAG` |
-| **原文链接** | [http://arxiv.org/abs/2612.01132v1](http://arxiv.org/abs/2612.01132v1) |
-
-**📝 摘要概括：**
-
-> 检索增强生成（RAG）已被广泛采用，使大语言模型（LLM）能够将外部知识源作为其回复的依据。然而，最近的研究表明，检索到的外部知识与模型的参数化知识之间存在冲突，可能导致幻觉输出，而当检索到的文档包含噪声时，这个问题会更加严重。在本文中，我们提出了冲突感知表示E……
-
-</details>
+> ⚠️ 今日暂无符合条件的论文（来自顶级机构的最近36小时内 RAG 相关论文）。
 
 ## 🗄️ 历史归档
 
 | 日期 | 论文数 | 报告链接 |
 |------|--------|----------|
+| 2026-12-03 | 0 篇 | [2026-12-03.md](daily/2026-12-03.md) |
 | 2026-12-02 | 2 篇 | [2026-12-02.md](daily/2026-12-02.md) |
 | 2026-12-01 | 4 篇 | [2026-12-01.md](daily/2026-12-01.md) |
 | 2026-11-30 | 0 篇 | [2026-11-30.md](daily/2026-11-30.md) |
@@ -96,7 +54,6 @@
 | 2026-10-22 | 1 篇 | [2026-10-22.md](daily/2026-10-22.md) |
 | 2026-10-21 | 0 篇 | [2026-10-21.md](daily/2026-10-21.md) |
 | 2026-10-20 | 0 篇 | [2026-10-20.md](daily/2026-10-20.md) |
-| 2026-10-18 | 0 篇 | [2026-10-18.md](daily/2026-10-18.md) |
 
 ## 🏛️ 顶级机构覆盖范围
 
@@ -109,4 +66,4 @@
 
 ---
 
-*由 [clawBot RAGDaily](https://github.com/Jacob-biu/clawBot) 自动维护 | 最后更新：2026-12-02 17:15 UTC*
+*由 [clawBot RAGDaily](https://github.com/Jacob-biu/clawBot) 自动维护 | 最后更新：2026-12-03 21:19 UTC*
