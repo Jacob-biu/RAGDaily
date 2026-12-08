@@ -16,14 +16,40 @@
 
 ---
 
-## 📅 今日论文 — 2026-12-07
+## 📅 今日论文 — 2026-12-08　　[→ 查看完整报告](daily/2026-12-08.md)
 
-> ⚠️ 今日暂无符合条件的论文（来自顶级机构的最近36小时内 RAG 相关论文）。
+> 共筛选出 **1** 篇论文 | 更新于 2026-12-08 07:26 UTC
+
+### 论文目录与概要
+
+| # | 论文标题 | 核心概要 | 来源机构 | 第一作者 |
+|---|---------|---------|---------|--------|
+| 1 | [MuR2: Mutually Guided Retrieval and Reasoning in GraphRAG fo…](http://arxiv.org/abs/2612.10481v1) | 基于图的检索增强生成（GraphRAG）通过使用图神经网络（GNN）检索关系证据，为大语言模型（LLM）推理提供支持，从而实现知识图谱问答（KGQA）。然而，在大多数 GraphRAG 框架中，检索器… | — | Qian Guo |
+
+### 论文详情
+
+<details>
+<summary><b>1. MuR2: Mutually Guided Retrieval and Reasoning in GraphRAG for Knowledge Graph Question Answering</b></summary>
+
+| 字段 | 内容 |
+|------|------|
+| **作者** | Qian Guo、Yajing Wu、Yongqiang Tang、Wensheng Zhang |
+| **所属机构** | （详见原文） |
+| **发布时间** | 2026-12-07T07:15:50Z |
+| **关键词** | `GraphRAG` · `RAG` |
+| **原文链接** | [http://arxiv.org/abs/2612.10481v1](http://arxiv.org/abs/2612.10481v1) |
+
+**📝 摘要概括：**
+
+> 基于图的检索增强生成（GraphRAG）通过使用图神经网络（GNN）检索关系证据，为大语言模型（LLM）推理提供支持，从而实现知识图谱问答（KGQA）。然而，在大多数 GraphRAG 框架中，检索器和 LLM 推理器通常在不同的阶段做出关键决策，这可能导致证据选择在语义上与推理器对问题的解释不一致。为此……
+
+</details>
 
 ## 🗄️ 历史归档
 
 | 日期 | 论文数 | 报告链接 |
 |------|--------|----------|
+| 2026-12-08 | 1 篇 | [2026-12-08.md](daily/2026-12-08.md) |
 | 2026-12-07 | 0 篇 | [2026-12-07.md](daily/2026-12-07.md) |
 | 2026-12-06 | 0 篇 | [2026-12-06.md](daily/2026-12-06.md) |
 | 2026-12-05 | 0 篇 | [2026-12-05.md](daily/2026-12-05.md) |
@@ -53,7 +79,6 @@
 | 2026-10-28 | 0 篇 | [2026-10-28.md](daily/2026-10-28.md) |
 | 2026-10-27 | 0 篇 | [2026-10-27.md](daily/2026-10-27.md) |
 | 2026-10-25 | 0 篇 | [2026-10-25.md](daily/2026-10-25.md) |
-| 2026-10-24 | 0 篇 | [2026-10-24.md](daily/2026-10-24.md) |
 
 ## 🏛️ 顶级机构覆盖范围
 
@@ -66,4 +91,4 @@
 
 ---
 
-*由 [clawBot RAGDaily](https://github.com/Jacob-biu/clawBot) 自动维护 | 最后更新：2026-12-07 03:01 UTC*
+*由 [clawBot RAGDaily](https://github.com/Jacob-biu/clawBot) 自动维护 | 最后更新：2026-12-08 07:26 UTC*
