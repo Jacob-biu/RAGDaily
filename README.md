@@ -16,32 +16,68 @@
 
 ---
 
-## 📅 今日论文 — 2026-12-09　　[→ 查看完整报告](daily/2026-12-09.md)
+## 📅 今日论文 — 2026-12-10　　[→ 查看完整报告](daily/2026-12-10.md)
 
-> 共筛选出 **1** 篇论文 | 更新于 2026-12-09 06:24 UTC
+> 共筛选出 **3** 篇论文 | 更新于 2026-12-10 10:10 UTC
 
 ### 论文目录与概要
 
 | # | 论文标题 | 核心概要 | 来源机构 | 第一作者 |
 |---|---------|---------|---------|--------|
-| 1 | [Noesis: Enterprise Knowledge Retrieval Without Confabulation…](http://arxiv.org/abs/2612.13449v1) | We evaluate Noesis, a production deterministic-first retrieval system, on the four regimes where ent… | — | Nicola Cogotti |
+| 1 | [ALEX: Adaptive Legal RAG via Complexity-Aware Routing and Co…](http://arxiv.org/abs/2612.14550v1) | 法律检索增强生成（RAG）已成为回答基于领域的法律问题的有效范式。然而，现有的法律 RAG 系统在两个方面仍然存在局限性：(i) 推理遵循与查询无关的工作流程，导致推理深度不匹配，并降低了准确性与效率… | — | Shiyuan Liu |
+| 2 | [GMM-RAG:A Cross-Modal Retrieval-Augmented Generation Framewo…](http://arxiv.org/abs/2612.14382v1) | 检索增强生成（RAG）已成为一种强大的范式，可用于提高大型语言模型（LLM）的事实准确性和可解释性。然而，现有的RAG框架主要侧重于单模态（仅文本）检索，未能充分利用多模态数据的隐性特征和关系特征。为… | — | Jie Wang |
+| 3 | [RadXAI: Evidence-Grounded and Verifiable Reasoning for Medic…](http://arxiv.org/abs/2612.14150v1) | 视觉语言模型（VLM）具有广泛的临床应用，因此对医疗 VLM 的需求日益增加。尽管 VLM 取得了令人鼓舞的成果，但它们容易出现幻觉，这些幻觉在临床上具有危险性，并且难以通过文本生成指标来捕捉。检索增… | Indian Institute of Technology Hyderabad, India、Indian Institute of Science Education and Research Berhampur, India | Shahira K. C. |
 
 ### 论文详情
 
 <details>
-<summary><b>1. Noesis: Enterprise Knowledge Retrieval Without Confabulation -- Conversations, Cross-Domain Synthesis, and Numerical Reasoning at Any Model Scale</b></summary>
+<summary><b>1. ALEX: Adaptive Legal RAG via Complexity-Aware Routing and Coherence-Driven Evidence Optimization</b></summary>
 
 | 字段 | 内容 |
 |------|------|
-| **作者** | Nicola Cogotti |
+| **作者** | Shiyuan Liu、Ao Sun、Beibei Hu、Xiaoyang Wang、Ying Zhang |
 | **所属机构** | （详见原文） |
-| **发布时间** | 2026-12-08T16:17:27Z |
-| **关键词** | `GraphRAG` · `RAG` |
-| **原文链接** | [http://arxiv.org/abs/2612.13449v1](http://arxiv.org/abs/2612.13449v1) |
+| **发布时间** | 2026-12-09T08:20:02Z |
+| **关键词** | `RAG` |
+| **原文链接** | [http://arxiv.org/abs/2612.14550v1](http://arxiv.org/abs/2612.14550v1) |
 
 **📝 摘要概括：**
 
-> We evaluate Noesis, a production deterministic-first retrieval system, on the four regimes where enterprise RAG actually runs: multi-turn conversations, cross-domain synthesis across separately maintained knowledge bases, numerical reasoning over financial documents, and grounded single-shot enterprise work. Current RAG and GraphRAG systems still produce confabulated values at rates exceeding 10% on real enterprise queries. Our headline results: …（翻译服务暂不可用）
+> 法律检索增强生成（RAG）已成为回答基于领域的法律问题的有效范式。然而，现有的法律 RAG 系统在两个方面仍然存在局限性：(i) 推理遵循与查询无关的工作流程，导致推理深度不匹配，并降低了准确性与效率之间的权衡；(ii) 检索根据查询与段落的相关性选择前 k 个段落，而不强制执行集合层面的连贯性，因此……
+
+</details>
+
+<details>
+<summary><b>2. GMM-RAG:A Cross-Modal Retrieval-Augmented Generation Framework via Graph Enhancement and Unified Multimodal Embedding</b></summary>
+
+| 字段 | 内容 |
+|------|------|
+| **作者** | Jie Wang、Honghua Huang、Xi Ge、Jianhui Su、Wen Liu 等（共 6 人） |
+| **所属机构** | （详见原文） |
+| **发布时间** | 2026-12-09T05:42:25Z |
+| **关键词** | `RAG` |
+| **原文链接** | [http://arxiv.org/abs/2612.14382v1](http://arxiv.org/abs/2612.14382v1) |
+
+**📝 摘要概括：**
+
+> 检索增强生成（RAG）已成为一种强大的范式，可用于提高大型语言模型（LLM）的事实准确性和可解释性。然而，现有的RAG框架主要侧重于单模态（仅文本）检索，未能充分利用多模态数据的隐性特征和关系特征。为了解决这一局限性，我们提出了 GM-RAG，这是一个新颖的跨模态检索增强生成框架，具有知识……
+
+</details>
+
+<details>
+<summary><b>3. RadXAI: Evidence-Grounded and Verifiable Reasoning for Medical VLMs Using Radiology Data</b></summary>
+
+| 字段 | 内容 |
+|------|------|
+| **作者** | Shahira K. C.、Abhimanyu Prajapati、Sai Jagarlamudi、Sagar Bisht、Koleti Yashwanth Chowdary 等（共 6 人） |
+| **所属机构** | Indian Institute of Technology Hyderabad, India；Indian Institute of Science Education and Research Berhampur, India |
+| **发布时间** | 2026-12-09T01:22:26Z |
+| **关键词** | `RAG` |
+| **原文链接** | [http://arxiv.org/abs/2612.14150v1](http://arxiv.org/abs/2612.14150v1) |
+
+**📝 摘要概括：**
+
+> 视觉语言模型（VLM）具有广泛的临床应用，因此对医疗 VLM 的需求日益增加。尽管 VLM 取得了令人鼓舞的成果，但它们容易出现幻觉，这些幻觉在临床上具有危险性，并且难以通过文本生成指标来捕捉。检索增强生成（RAG）通过在自回归生成过程中纳入相关外部知识，有助于减少幻觉。在这项工作中，我们……
 
 </details>
 
@@ -49,6 +85,7 @@
 
 | 日期 | 论文数 | 报告链接 |
 |------|--------|----------|
+| 2026-12-10 | 3 篇 | [2026-12-10.md](daily/2026-12-10.md) |
 | 2026-12-09 | 1 篇 | [2026-12-09.md](daily/2026-12-09.md) |
 | 2026-12-08 | 1 篇 | [2026-12-08.md](daily/2026-12-08.md) |
 | 2026-12-07 | 0 篇 | [2026-12-07.md](daily/2026-12-07.md) |
@@ -78,7 +115,6 @@
 | 2026-10-30 | 0 篇 | [2026-10-30.md](daily/2026-10-30.md) |
 | 2026-10-29 | 1 篇 | [2026-10-29.md](daily/2026-10-29.md) |
 | 2026-10-28 | 0 篇 | [2026-10-28.md](daily/2026-10-28.md) |
-| 2026-10-27 | 0 篇 | [2026-10-27.md](daily/2026-10-27.md) |
 
 ## 🏛️ 顶级机构覆盖范围
 
@@ -91,4 +127,4 @@
 
 ---
 
-*由 [clawBot RAGDaily](https://github.com/Jacob-biu/clawBot) 自动维护 | 最后更新：2026-12-09 06:24 UTC*
+*由 [clawBot RAGDaily](https://github.com/Jacob-biu/clawBot) 自动维护 | 最后更新：2026-12-10 10:10 UTC*
