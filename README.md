@@ -16,39 +16,15 @@
 
 ---
 
-## 📅 今日论文 — 2026-12-11　　[→ 查看完整报告](daily/2026-12-11.md)
+## 📅 今日论文 — 2026-12-12
 
-> 共筛选出 **1** 篇论文 | 更新于 2026-12-11 11:24 UTC
-
-### 论文目录与概要
-
-| # | 论文标题 | 核心概要 | 来源机构 | 第一作者 |
-|---|---------|---------|---------|--------|
-| 1 | [From Monolithic Optimization to Deterministic Governance: Th…](http://arxiv.org/abs/2612.16401v1) | 大型语言模型的非确定性是其在金融、法律、医学和教育等高精度领域部署的根本障碍，任何采样参数都无法将其从整体模型中消除。这些领域需要的不是一个可能正确的答案，而是一个可交付、可审计、可问责的确定性答案。… | Zhuhai National Taxation Bureau, China | Jianfeng Ye |
-
-### 论文详情
-
-<details>
-<summary><b>1. From Monolithic Optimization to Deterministic Governance: The Main Driver and Trust Guarantee for Stably Exceeding Experts in Agentic GraphRAG</b></summary>
-
-| 字段 | 内容 |
-|------|------|
-| **作者** | Jianfeng Ye |
-| **所属机构** | Zhuhai National Taxation Bureau, China |
-| **发布时间** | 2026-12-10T09:19:46Z |
-| **关键词** | `GraphRAG` · `RAG` |
-| **原文链接** | [http://arxiv.org/abs/2612.16401v1](http://arxiv.org/abs/2612.16401v1) |
-
-**📝 摘要概括：**
-
-> 大型语言模型的非确定性是其在金融、法律、医学和教育等高精度领域部署的根本障碍，任何采样参数都无法将其从整体模型中消除。这些领域需要的不是一个可能正确的答案，而是一个可交付、可审计、可问责的确定性答案。本文在税务法规知识图谱上构建了一个轻量级层，其中包含一个单一的……
-
-</details>
+> ⚠️ 今日暂无符合条件的论文（来自顶级机构的最近36小时内 RAG 相关论文）。
 
 ## 🗄️ 历史归档
 
 | 日期 | 论文数 | 报告链接 |
 |------|--------|----------|
+| 2026-12-12 | 0 篇 | [2026-12-12.md](daily/2026-12-12.md) |
 | 2026-12-11 | 1 篇 | [2026-12-11.md](daily/2026-12-11.md) |
 | 2026-12-10 | 3 篇 | [2026-12-10.md](daily/2026-12-10.md) |
 | 2026-12-09 | 1 篇 | [2026-12-09.md](daily/2026-12-09.md) |
@@ -78,7 +54,6 @@
 | 2026-11-01 | 0 篇 | [2026-11-01.md](daily/2026-11-01.md) |
 | 2026-10-31 | 0 篇 | [2026-10-31.md](daily/2026-10-31.md) |
 | 2026-10-30 | 0 篇 | [2026-10-30.md](daily/2026-10-30.md) |
-| 2026-10-29 | 1 篇 | [2026-10-29.md](daily/2026-10-29.md) |
 
 ## 🏛️ 顶级机构覆盖范围
 
@@ -91,4 +66,4 @@
 
 ---
 
-*由 [clawBot RAGDaily](https://github.com/Jacob-biu/clawBot) 自动维护 | 最后更新：2026-12-11 11:24 UTC*
+*由 [clawBot RAGDaily](https://github.com/Jacob-biu/clawBot) 自动维护 | 最后更新：2026-12-12 11:43 UTC*
