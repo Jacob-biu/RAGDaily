@@ -16,32 +16,32 @@
 
 ---
 
-## 📅 今日论文 — 2026-12-15　　[→ 查看完整报告](daily/2026-12-15.md)
+## 📅 今日论文 — 2026-12-16　　[→ 查看完整报告](daily/2026-12-16.md)
 
-> 共筛选出 **1** 篇论文 | 更新于 2026-12-15 15:56 UTC
+> 共筛选出 **1** 篇论文 | 更新于 2026-12-16 09:43 UTC
 
 ### 论文目录与概要
 
 | # | 论文标题 | 核心概要 | 来源机构 | 第一作者 |
 |---|---------|---------|---------|--------|
-| 1 | [Hierarchical Sim-GraphRAG for LLM-Assisted Conceptual Design…](http://arxiv.org/abs/2612.22023v1) | 用于捕获翻滚目标的自由飞行双臂空间机器人的概念设计需要跨各种任务条件进行多体动力学（MBD）模拟。求解器成本高昂，限制了在早期设计阶段评估的实验设计（DOE）案例数量。传统的代理模型和关键绩效指标（K… | — | Hyeon-Ho Yang |
+| 1 | [GraphWrite-RL: Writable Graph Control with Source-Admissible…](http://arxiv.org/abs/2612.23703v1) | 在多跳问答中，一段文本中的关系可以帮助检索代理找到下一段文本。GraphWrite-RL 训练一个策略，为每个问题构建一个临时图。图一开始是空的。当策略读取段落时，它会选择要添加的候选关系。在一个步骤… | — | Guoliang Xu |
 
 ### 论文详情
 
 <details>
-<summary><b>1. Hierarchical Sim-GraphRAG for LLM-Assisted Conceptual Design of a Dual-Arm Space Robot Capturing Tumbling Targets</b></summary>
+<summary><b>1. GraphWrite-RL: Writable Graph Control with Source-Admissible Reinforcement Learning</b></summary>
 
 | 字段 | 内容 |
 |------|------|
-| **作者** | Hyeon-Ho Yang、Keon-Ik Jang、Eun-Ho Jung、Jae-Hung Han |
+| **作者** | Guoliang Xu、James E. Corter |
 | **所属机构** | （详见原文） |
-| **发布时间** | 2026-12-14T11:26:56Z |
+| **发布时间** | 2026-12-15T04:20:37Z |
 | **关键词** | `GraphRAG` · `RAG` |
-| **原文链接** | [http://arxiv.org/abs/2612.22023v1](http://arxiv.org/abs/2612.22023v1) |
+| **原文链接** | [http://arxiv.org/abs/2612.23703v1](http://arxiv.org/abs/2612.23703v1) |
 
 **📝 摘要概括：**
 
-> 用于捕获翻滚目标的自由飞行双臂空间机器人的概念设计需要跨各种任务条件进行多体动力学（MBD）模拟。求解器成本高昂，限制了在早期设计阶段评估的实验设计（DOE）案例数量。传统的代理模型和关键绩效指标（KPI）表还将时程数据简化为摘要指标，其中省略了接触序列和关节饱和度……
+> 在多跳问答中，一段文本中的关系可以帮助检索代理找到下一段文本。GraphWrite-RL 训练一个策略，为每个问题构建一个临时图。图一开始是空的。当策略读取段落时，它会选择要添加的候选关系。在一个步骤中添加的边可以指导下一次搜索。为了防止策略通过引用自己的图谱来获得积分，证据账本将答案证据限制在……
 
 </details>
 
@@ -49,6 +49,7 @@
 
 | 日期 | 论文数 | 报告链接 |
 |------|--------|----------|
+| 2026-12-16 | 1 篇 | [2026-12-16.md](daily/2026-12-16.md) |
 | 2026-12-15 | 1 篇 | [2026-12-15.md](daily/2026-12-15.md) |
 | 2026-12-14 | 0 篇 | [2026-12-14.md](daily/2026-12-14.md) |
 | 2026-12-13 | 0 篇 | [2026-12-13.md](daily/2026-12-13.md) |
@@ -78,7 +79,6 @@
 | 2026-11-05 | 0 篇 | [2026-11-05.md](daily/2026-11-05.md) |
 | 2026-11-04 | 0 篇 | [2026-11-04.md](daily/2026-11-04.md) |
 | 2026-11-03 | 0 篇 | [2026-11-03.md](daily/2026-11-03.md) |
-| 2026-11-02 | 0 篇 | [2026-11-02.md](daily/2026-11-02.md) |
 
 ## 🏛️ 顶级机构覆盖范围
 
@@ -91,4 +91,4 @@
 
 ---
 
-*由 [clawBot RAGDaily](https://github.com/Jacob-biu/clawBot) 自动维护 | 最后更新：2026-12-15 15:56 UTC*
+*由 [clawBot RAGDaily](https://github.com/Jacob-biu/clawBot) 自动维护 | 最后更新：2026-12-16 09:43 UTC*
