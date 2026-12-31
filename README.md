@@ -16,39 +16,15 @@
 
 ---
 
-## 📅 今日论文 — 2026-12-30　　[→ 查看完整报告](daily/2026-12-30.md)
+## 📅 今日论文 — 2026-12-31
 
-> 共筛选出 **1** 篇论文 | 更新于 2026-12-30 02:25 UTC
-
-### 论文目录与概要
-
-| # | 论文标题 | 核心概要 | 来源机构 | 第一作者 |
-|---|---------|---------|---------|--------|
-| 1 | [ORPilot 0.2: Improving Modeling Reliability through Solution…](http://arxiv.org/abs/2612.45556v1) | 本文介绍了ORPilot 0.2，它在ORPilot（一种用于运筹学建模的开源智能体AI系统）的基础上，为中间表示（IR）组件增加了可执行的解验证和检索增强生成（RAG）功能，以提高ORPilot的建… | — | Guangrui Xie |
-
-### 论文详情
-
-<details>
-<summary><b>1. ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation</b></summary>
-
-| 字段 | 内容 |
-|------|------|
-| **作者** | Guangrui Xie |
-| **所属机构** | （详见原文） |
-| **发布时间** | 2026-12-28T21:00:07Z |
-| **关键词** | `RAG` |
-| **原文链接** | [http://arxiv.org/abs/2612.45556v1](http://arxiv.org/abs/2612.45556v1) |
-
-**📝 摘要概括：**
-
-> 本文介绍了ORPilot 0.2，它在ORPilot（一种用于运筹学建模的开源智能体AI系统）的基础上，为中间表示（IR）组件增加了可执行的解验证和检索增强生成（RAG）功能，以提高ORPilot的建模可靠性。解法验证组件包含一个 LLM 代理，该代理在成功求解后编写一个用于验证的 Python 程序。Python…
-
-</details>
+> ⚠️ 今日暂无符合条件的论文（来自顶级机构的最近36小时内 RAG 相关论文）。
 
 ## 🗄️ 历史归档
 
 | 日期 | 论文数 | 报告链接 |
 |------|--------|----------|
+| 2026-12-31 | 0 篇 | [2026-12-31.md](daily/2026-12-31.md) |
 | 2026-12-30 | 1 篇 | [2026-12-30.md](daily/2026-12-30.md) |
 | 2026-12-29 | 0 篇 | [2026-12-29.md](daily/2026-12-29.md) |
 | 2026-12-28 | 0 篇 | [2026-12-28.md](daily/2026-12-28.md) |
@@ -78,7 +54,6 @@
 | 2026-12-04 | 1 篇 | [2026-12-04.md](daily/2026-12-04.md) |
 | 2026-12-03 | 0 篇 | [2026-12-03.md](daily/2026-12-03.md) |
 | 2026-12-02 | 2 篇 | [2026-12-02.md](daily/2026-12-02.md) |
-| 2026-12-01 | 4 篇 | [2026-12-01.md](daily/2026-12-01.md) |
 
 ## 🏛️ 顶级机构覆盖范围
 
@@ -91,4 +66,4 @@
 
 ---
 
-*由 [clawBot RAGDaily](https://github.com/Jacob-biu/clawBot) 自动维护 | 最后更新：2026-12-30 02:25 UTC*
+*由 [clawBot RAGDaily](https://github.com/Jacob-biu/clawBot) 自动维护 | 最后更新：2026-12-31 02:10 UTC*
